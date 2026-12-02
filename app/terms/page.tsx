@@ -83,8 +83,8 @@ export default function TermsPage() {
           <p><strong className="text-brand-text">Pro subscription.</strong> Pro costs $6.99 per month or $49 per year, plus any sales tax that applies. Pro includes unlimited analyses, every document type and language, Fight Back Kit access on flagged documents, permanent shareable result links, and priority processing.</p>
           <p><strong className="text-brand-text">Automatic renewal.</strong> Pro subscriptions renew automatically at the end of each monthly or yearly period, and the card you used is charged the price shown at checkout, until you cancel. We will tell you in advance by email before any price change takes effect.</p>
           <p><strong className="text-brand-text">30-Day Pass.</strong> The 30-Day Pass is a one-time $2.99 purchase that gives Pro features for 30 days. It does not renew.</p>
-          <p><strong className="text-brand-text">Refunds.</strong> We offer a full refund within 7 days of your first charge if you are not satisfied. Contact us at <a href="mailto:support@rembydesign.com" className="text-red-400 hover:underline">support@rembydesign.com</a>. After 7 days, charges are non-refundable but you may cancel at any time to stop future billing.</p>
-          <p><strong className="text-brand-text">Cancellation.</strong> Cancel your Pro subscription at any time by emailing <a href="mailto:support@rembydesign.com" className="text-red-400 hover:underline">support@rembydesign.com</a> from the email address you used at checkout. We confirm the cancellation by email, and no further charges are made. You keep Pro access until the end of the period you already paid for.</p>
+          <p><strong className="text-brand-text">Refunds.</strong> We offer a full refund within 7 days of your first charge if you are not satisfied. Contact us at <a href="mailto:support@screwedscore.com" className="text-red-400 hover:underline">support@screwedscore.com</a>. After 7 days, charges are non-refundable but you may cancel at any time to stop future billing.</p>
+          <p><strong className="text-brand-text">Cancellation.</strong> Cancel your Pro subscription at any time by emailing <a href="mailto:support@screwedscore.com" className="text-red-400 hover:underline">support@screwedscore.com</a> from the email address you used at checkout. We confirm the cancellation by email, and no further charges are made. You keep Pro access until the end of the period you already paid for.</p>
         </Section>
 
         <Section title="5. Intellectual Property">
@@ -118,7 +118,7 @@ export default function TermsPage() {
           <p>Questions about these Terms? Contact us:</p>
           <div className="rounded-xl border border-brand-border bg-brand-surface p-4 space-y-1">
             <p><strong className="text-brand-text">REMbyDesign LLC</strong></p>
-            <p>Email: <a href="mailto:support@rembydesign.com" className="text-red-400 hover:underline">support@rembydesign.com</a></p>
+            <p>Email: <a href="mailto:support@screwedscore.com" className="text-red-400 hover:underline">support@screwedscore.com</a></p>
             <p>Website: <a href="https://www.screwedscore.com" className="text-red-400 hover:underline">screwedscore.com</a></p>
           </div>
         </Section>

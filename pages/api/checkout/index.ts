@@ -78,7 +78,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
           // Shown under the Subscribe button so the renewal terms are clear before payment.
           custom_text: {
             submit: {
-              message: 'Your plan renews automatically at the price shown until you cancel. Cancel any time by emailing support@rembydesign.com; you keep Pro until the end of the period you paid for.',
+              message: 'Your plan renews automatically at the price shown until you cancel. Cancel any time by emailing support@screwedscore.com; you keep Pro until the end of the period you paid for.',
             },
           },
           success_url: `${origin}/paid?session_id={CHECKOUT_SESSION_ID}`,

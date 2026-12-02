@@ -106,7 +106,7 @@ export default function ProPage() {
         </div>
         <p className="text-center text-xs text-brand-sub/80 mt-5 max-w-2xl mx-auto leading-relaxed">
           Monthly and Yearly plans renew automatically at the price shown until you cancel. Cancel any time by
-          emailing <a href="mailto:support@rembydesign.com" className="underline underline-offset-2 hover:text-brand-text">support@rembydesign.com</a>;
+          emailing <a href="mailto:support@screwedscore.com" className="underline underline-offset-2 hover:text-brand-text">support@screwedscore.com</a>;
           you keep Pro until the end of the period you paid for. The 30-Day Pass never renews. By continuing to
           checkout you agree to the <Link href="/terms" className="underline underline-offset-2 hover:text-brand-text">Terms of Service</Link>.
         </p>
