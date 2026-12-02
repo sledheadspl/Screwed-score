@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { Zap, CheckCircle, Loader2, ShieldCheck } from 'lucide-react'
 
 const PERKS = [
@@ -22,8 +23,8 @@ const PLANS: {
   badge?: string
   featured?: boolean
 }[] = [
-  { id: 'monthly', name: 'Monthly', price: '$6.99', per: '/month', note: 'Cancel anytime' },
-  { id: 'yearly',  name: 'Yearly',  price: '$49',   per: '/year',  note: '≈ $4.08/mo — cancel anytime', badge: 'Save 41%', featured: true },
+  { id: 'monthly', name: 'Monthly', price: '$6.99', per: '/month', note: 'Renews at $6.99 a month until you cancel' },
+  { id: 'yearly',  name: 'Yearly',  price: '$49',   per: '/year',  note: '≈ $4.08/mo. Renews at $49 a year until you cancel', badge: 'Save 41%', featured: true },
   { id: 'pass',    name: '30-Day Pass', price: '$2.99', per: 'one-time', note: 'No subscription. Just 30 days.' },
 ]
 
@@ -103,6 +104,12 @@ export default function ProPage() {
             </div>
           ))}
         </div>
+        <p className="text-center text-xs text-brand-sub/80 mt-5 max-w-2xl mx-auto leading-relaxed">
+          Monthly and Yearly plans renew automatically at the price shown until you cancel. Cancel any time by
+          emailing <a href="mailto:support@screwedscore.com" className="underline underline-offset-2 hover:text-brand-text">support@screwedscore.com</a>;
+          you keep Pro until the end of the period you paid for. The 30-Day Pass never renews. By continuing to
+          checkout you agree to the <Link href="/terms" className="underline underline-offset-2 hover:text-brand-text">Terms of Service</Link>.
+        </p>
         {error && <p className="text-center text-sm text-red-400 mt-4">{error}</p>}
       </section>
 
