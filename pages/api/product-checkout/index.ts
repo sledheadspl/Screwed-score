@@ -32,6 +32,7 @@ const PRODUCT_MAP: Record<string, { priceId: string; subscription: boolean }> = 
   'academy-noise-diagnosis':  { priceId: 'price_1UfSF7EKDzEsz6UjRDHwu4Kl', subscription: false }, // $29
   'academy-fight-back':       { priceId: 'price_1UfSF9EKDzEsz6UjuBARdmhx', subscription: false }, // $39
   'academy-bundle':           { priceId: 'price_1UfSFAEKDzEsz6UjOh8x9Ags', subscription: false }, // $106
+  'academy-dodge-ram-climate': { priceId: 'price_REPLACE_ACADEMY_DODGE_RAM_CLIMATE', subscription: false }, // $9.99
 
   // ── Quick-Fix Series 1 (live prices live in lib/quick-fix.ts) ───────────
   ...Object.fromEntries(
