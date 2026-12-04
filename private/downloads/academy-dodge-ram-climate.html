@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dodge RAM Dual Zone Climate Control: Diagnosis and Repair — ScrewedScore Academy</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #050505; --surface: #0f0f0f; --gold: #ffd60a; --gold-dim: rgba(255,214,10,0.08);
+    --gold-border: rgba(255,214,10,0.25); --text: #f2f2f2; --sub: rgba(242,242,242,0.55);
+    --border: rgba(255,255,255,0.08); --font: -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 15px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 24px 100px; }
+  .brand { display: flex; align-items: center; gap: 8px; margin-bottom: 40px; flex-wrap: wrap; }
+  .brand-logo { font-weight: 900; font-size: 18px; letter-spacing: -0.02em; }
+  .brand-logo span { color: var(--gold); }
+  .brand-tag { font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; background: var(--gold-dim); color: var(--gold); border: 1px solid var(--gold-border); border-radius: 100px; padding: 3px 10px; }
+  h1 { font-size: 34px; font-weight: 900; line-height: 1.15; margin-bottom: 12px; letter-spacing: -0.02em; }
+  .subtitle { color: var(--sub); font-size: 16px; margin-bottom: 32px; }
+  h2 { font-size: 22px; font-weight: 800; margin: 44px 0 12px; color: var(--gold); }
+  h3 { font-size: 16px; font-weight: 700; margin: 22px 0 8px; }
+  p { margin-bottom: 14px; }
+  ol, ul { margin: 0 0 16px 22px; }
+  li { margin-bottom: 6px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; margin: 18px 0; }
+  .checkpoint { background: var(--gold-dim); border: 1px solid var(--gold-border); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
+  .checkpoint strong { color: var(--gold); }
+  table { width: 100%; border-collapse: collapse; margin: 14px 0 20px; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--gold); font-weight: 700; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; }
+  .footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); color: var(--sub); font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="brand">
+    <div class="brand-logo">Screwed<span>Score</span></div>
+    <div class="brand-tag">Academy</div>
+  </div>
+
+  <h1>Dodge RAM Dual Zone Climate Control: Diagnosis and Repair</h1>
+  <p class="subtitle">Bench test, clean, and verify a 2006-2007 Dodge RAM dual zone head unit before you replace a part.</p>
+
+  <h2>Module 1: How the Dual Zone System Works</h2>
+  <p>The climate control system has three linked parts. The control head sends your selections for temperature, fan speed, and mode to the heater control module. The module reads those inputs, drives the blend and mode actuators (flap regulators), and reports faults. Wiring carries power, ground, and signals between them.</p>
+  <table>
+    <tr><th>Component</th><th>Role</th><th>Common failure</th></tr>
+    <tr><td>Control head</td><td>Buttons, slide controls, display</td><td>Worn or dirty slide pots, failed backlight</td></tr>
+    <tr><td>Heater control module</td><td>Processes inputs, drives outputs</td><td>Internal fault, poor power or ground</td></tr>
+    <tr><td>Wiring and connectors</td><td>Carries power, ground, signals</td><td>Chafing, corrosion, loose pins</td></tr>
+    <tr><td>Flap actuators</td><td>Move air doors for mode and temperature</td><td>Stripped gears, electrical failure, binding</td></tr>
+  </table>
+  <p>A short or open code can start in any of these parts. This course tests them in order, from easiest to most involved, so you never replace a good part by guessing.</p>
+
+  <h2>Module 2: Intake and Bench Testing the Control Head</h2>
+  <p>Record the facts before you touch the unit. Write down the VIN, the part number, and the exact symptoms. Photograph the label and connector, then disconnect the battery.</p>
+  <p>Test the control head outside the truck:</p>
+  <ol>
+    <li><strong>Power and ground.</strong> Confirm battery voltage on the constant and ignition feeds, and a solid ground.</li>
+    <li><strong>Illumination and display.</strong> Check that the backlight and every segment light. Watch for flicker or dim segments.</li>
+    <li><strong>Buttons.</strong> Press each one and note any stuck or non-returning key.</li>
+    <li><strong>Slide controls.</strong> Move each slider through its full travel and note dead spots or jumps.</li>
+    <li><strong>Output signals.</strong> With power on, measure the signals sent to the module and confirm they change with each control.</li>
+  </ol>
+  <div class="checkpoint"><strong>Checkpoint:</strong> A video or photo log of every bench result exists before you change anything.</div>
+
+  <h2>Module 3: Cleaning and Testing the Slide Controls</h2>
+  <p>Dirty or worn slide potentiometers (pots) cause erratic temperature, fan, and mode behavior. They are often the first fault to fix and the cheapest to confirm.</p>
+  <ol>
+    <li>Remove the slider assemblies as the service procedure describes.</li>
+    <li>Spray contact cleaner into the track and onto the wiper contacts.</li>
+    <li>Work each slider back and forth 30 to 50 times, then wipe with isopropyl alcohol.</li>
+    <li>Measure before and after cleaning. End-to-end resistance should be steady and near the rated value. Sweep the wiper and check that the reading changes smoothly with no gaps. With a 5V reference, wiper voltage should move smoothly from near 0V to near 5V.</li>
+    <li>Replace any pot that still shows gaps, noise, or resistance spikes.</li>
+  </ol>
+  <div class="checkpoint"><strong>Checkpoint:</strong> Each slider reads smoothly from end to end on the meter.</div>
+
+  <h2>Module 4: Short and Open Circuit Diagnosis</h2>
+  <p>With the battery disconnected and the connectors unplugged, test the harness:</p>
+  <ol>
+    <li><strong>Continuity to ground and power.</strong> Measure each circuit to ground and to battery voltage. A very low reading to ground or power is a short.</li>
+    <li><strong>Open circuits.</strong> Measure end to end on each wire. Infinite resistance where continuity is expected is an open.</li>
+    <li><strong>Connector inspection.</strong> Check every terminal for corrosion, spread pins, pushed-out terminals, and burn marks. Reseat each terminal until it locks.</li>
+    <li><strong>Wiggle test.</strong> Set the meter to continuity and flex the harness, especially near the steering column, the firewall pass-through, and the head unit. A reading that drops in and out points to a chafed or broken wire.</li>
+    <li><strong>Repair.</strong> Cut out the damaged section and solder in new wire with heat-shrink, or replace the harness section. Avoid crimp-only repairs in high-vibration areas.</li>
+  </ol>
+  <div class="checkpoint"><strong>Checkpoint:</strong> Every circuit reads as the wiring diagram specifies, with no intermittent readings.</div>
+
+  <h2>Module 5: Flap Actuators and the Heater Control Module</h2>
+  <p>Mechanical failures can look like electrical faults on a scan, so test each actuator on its own under power.</p>
+  <ol>
+    <li>Identify each actuator (mode, recirculation, and temperature doors) on the wiring diagram.</li>
+    <li>With the actuator disconnected, measure its resistance and compare it to the specification.</li>
+    <li>Apply 12V and ground with the bench supply. Confirm the motor runs and the door moves freely. Reverse polarity and confirm the door travels the other way.</li>
+    <li>If the actuator has position feedback, confirm the signal changes smoothly across its travel.</li>
+    <li>Replace any actuator that binds, stalls, or fails the powered test.</li>
+  </ol>
+  <p>Test the module only after the wiring, connectors, and actuators are proven good. Replacing a module to fix a wiring fault is a common and costly mistake. If power, ground, and wiring all test good but the outputs do not respond, the module is the suspect. Follow any required setup or relearn procedure in the service manual after replacement.</p>
+  <div class="checkpoint"><strong>Checkpoint:</strong> You can name the specific fault, and your measurements support it.</div>
+
+  <h2>Module 6: In-Vehicle Verification and Scan Clearing</h2>
+  <p>A bench pass does not prove the repair. Test in the truck under real conditions.</p>
+  <ol>
+    <li>Reconnect the battery and clear stored codes with a scan tool that reaches the HVAC or body module.</li>
+    <li>Run every function: a temperature sweep from full cold to full hot on both zones, every fan speed, each mode, recirculation on and off, dual zone on and off, and A/C if equipped.</li>
+    <li>Let the system run for at least 15 minutes, then recheck every function. Intermittent faults often appear after the module warms up.</li>
+    <li>Rescan for codes. The target is a clean scan with every function working.</li>
+  </ol>
+  <div class="checkpoint"><strong>Checkpoint:</strong> A clean scan, and every function passes after a 15-minute run.</div>
+
+  <h2>Module 7: Documentation, Symptoms, and Review</h2>
+  <p>Records protect both you and the customer. Keep photos and video of each test, multimeter readings before and after each repair, parts with part numbers and receipts, a dated test log, and scan results before and after. A short video of the in-truck test is the strongest evidence in any dispute.</p>
+  <h3>Symptoms and likely causes</h3>
+  <table>
+    <tr><th>Symptom</th><th>Likely cause</th><th>Check first</th></tr>
+    <tr><td>Temperature or fan jumps, dead spots</td><td>Worn or dirty slide pot</td><td>Module 3</td></tr>
+    <tr><td>Mode door does not move</td><td>Actuator failure or broken linkage</td><td>Module 5</td></tr>
+    <tr><td>Display dim or segments missing</td><td>Backlight circuit or board fault</td><td>Module 2</td></tr>
+    <tr><td>Intermittent failures</td><td>Chafed wire or loose connector</td><td>Module 4, wiggle test</td></tr>
+    <tr><td>Short or open code on scan</td><td>Wiring, connector, or module</td><td>Module 4, then Module 5</td></tr>
+    <tr><td>Correct readings but wrong output</td><td>Module or harness</td><td>Modules 4 and 5</td></tr>
+  </table>
+  <h3>Review questions</h3>
+  <ol>
+    <li>Why bench test the control head before testing the wiring?</li>
+    <li>What does a very low resistance to ground on a circuit indicate?</li>
+    <li>Why should you test actuators under power, not just by resistance?</li>
+    <li>What is the most common reason a module gets replaced unnecessarily?</li>
+    <li>Why is a 15-minute in-vehicle run part of the test?</li>
+  </ol>
+  <h3>Answer key</h3>
+  <ol>
+    <li>The bench test separates head faults from wiring faults, so you do not chase a wiring problem that is really in the control head.</li>
+    <li>A short to ground. Current has a low-resistance path that bypasses the intended load.</li>
+    <li>A motor or gear can measure correctly at rest but bind, stall, or fail to travel under power.</li>
+    <li>Replacing the module to fix a wiring or connector fault, without proving the module is at fault.</li>
+    <li>Some faults, especially in the module or harness, appear only after the system warms up.</li>
+  </ol>
+
+  <div class="footer">
+    Safety: disconnect the battery before removing the control head or probing connectors. Confirm all pinouts, connector locations, and specifications in a factory service manual or wiring diagram for your exact truck before probing. This course is general education, not a substitute for a service manual.
+  </div>
+
+</div>
+</body>
+</html>

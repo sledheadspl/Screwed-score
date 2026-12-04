@@ -9,6 +9,7 @@ const VALID_COURSES = new Set([
   'academy-check-engine',
   'academy-noise-diagnosis',
   'academy-fight-back',
+  'academy-dodge-ram-climate',
 ])
 const VALID_TYPES = new Set(['question', 'win', 'tip'])
 

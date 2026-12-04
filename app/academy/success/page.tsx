@@ -14,6 +14,7 @@ const PRODUCTS: Record<string, { name: string; download: string }> = {
   'academy-estimate-mastery': { name: 'Repair Estimate Mastery', download: '/downloads/academy-estimate-mastery.html' },
   'academy-check-engine':     { name: 'Check Engine Light: Complete Diagnostic Course', download: '/downloads/academy-check-engine.html' },
   'academy-noise-diagnosis':  { name: 'Car Noise Diagnosis: Complete Course', download: '/downloads/academy-noise-diagnosis.html' },
+  'academy-dodge-ram-climate': { name: 'Dodge RAM Dual Zone Climate Control: Diagnosis and Repair', download: '/downloads/academy-dodge-ram-climate.html' },
   'academy-fight-back':       { name: 'Fight Back: Complete Dispute & Consumer Protection Course', download: '/downloads/academy-fight-back.html' },
   'academy-bundle':           { name: 'ScrewedScore Academy — Complete Bundle', download: '/downloads/academy-bundle.html' },
 }

@@ -20,6 +20,8 @@ export interface Course {
   subtitle: string
   price: string
   priceUsd: number
+  /** Sold on its own; left out of the bundle's full-price total. */
+  standalone?: boolean
   badge: string | null
   metaDescription: string
   whoFor: string[]
@@ -154,11 +156,45 @@ export const COURSES: Course[] = [
   },
 ]
 
+// Standalone course (added after the four-course bundle; not part of it).
+COURSES.push({
+  id: 'academy-dodge-ram-climate',
+  slug: 'dodge-ram-climate-control-course',
+  icon: Gauge,
+  title: 'Dodge RAM Dual Zone Climate Control: Diagnosis and Repair',
+  subtitle: 'Bench test, clean, and verify a 2006-2007 Dodge RAM dual zone head unit before you replace a part.',
+  price: '$9.99',
+  priceUsd: 9.99,
+  standalone: true,
+  badge: 'New',
+  metaDescription: 'A 7-module lesson on diagnosing a 2006-2007 Dodge RAM dual zone climate control: bench testing the control head, cleaning slide controls, short and open circuit checks, flap actuator tests, and in-vehicle verification.',
+  whoFor: [
+    'Your 2006-2007 Dodge RAM climate control is erratic, dead, or showing a short or open code.',
+    'You have a control head or module and want to know whether it is worth repairing.',
+    'You want documentation that proves a repair works before you hand the truck back.',
+  ],
+  outcomes: [
+    'Bench test a control head and record results that prove what works.',
+    'Clean and measure slide potentiometers and find the ones that need replacing.',
+    'Separate wiring faults from actuator faults and module faults.',
+    'Verify a repair in the vehicle and document it for a customer or a dispute.',
+  ],
+  modules: [
+    { title: 'How the Dual Zone System Works', summary: 'The control head, heater control module, wiring and flap actuators, and why the fault can sit in any of them.' },
+    { title: 'Intake and Bench Testing the Control Head', summary: 'Documenting the unit, then testing power, display, buttons, sliders and output signals on the bench.' },
+    { title: 'Cleaning and Testing the Slide Controls', summary: 'Cleaning the potentiometer tracks and measuring each slider end to end to find the worn ones.' },
+    { title: 'Short and Open Circuit Diagnosis', summary: 'Continuity, resistance and wiggle tests that find shorts, opens and intermittent wiring faults.' },
+    { title: 'Flap Actuators and the Heater Control Module', summary: 'Powered tests for each door actuator, and the checks that justify (or rule out) replacing the module.' },
+    { title: 'In-Vehicle Verification and Scan Clearing', summary: 'Clearing codes, running every function for 15 minutes, and rescanning to confirm the repair holds.' },
+    { title: 'Documentation, Symptoms and Review', summary: 'Building a repair record that protects you, a symptom-to-cause table, and review questions with answers.' },
+  ],
+})
+
 export const COURSE_BY_SLUG: Record<string, Course> = Object.fromEntries(COURSES.map(c => [c.slug, c]))
 
 export const BUNDLE = {
   id: 'academy-bundle',
   price: '$106',
   priceUsd: 106,
-  fullPriceUsd: COURSES.reduce((sum, c) => sum + c.priceUsd, 0),
+  fullPriceUsd: COURSES.filter(c => !c.standalone).reduce((sum, c) => sum + c.priceUsd, 0),
 }

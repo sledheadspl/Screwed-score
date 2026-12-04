@@ -158,6 +158,13 @@ export const PRODUCT_CATALOG: Record<string, {
     defaultPath: '/downloads/academy-noise-diagnosis.html',
     accentColor: '#ffd60a',
   },
+  'academy-dodge-ram-climate': {
+    name: 'Dodge RAM Dual Zone Climate Control: Diagnosis and Repair',
+    tagline: 'Bench test, clean and verify a 2006-2007 Dodge RAM climate control head unit.',
+    deliveryEnvKey: 'PRODUCT_LINK_ACADEMY_DODGE_RAM_CLIMATE',
+    defaultPath: '/downloads/academy-dodge-ram-climate.html',
+    accentColor: '#ffd60a',
+  },
   'academy-fight-back': {
     name: 'Fight Back: Complete Dispute & Consumer Protection Course',
     tagline: 'A full system for disputing bad bills, bad charges, and bad service.',

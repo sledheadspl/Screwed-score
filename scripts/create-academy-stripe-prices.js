@@ -62,6 +62,13 @@ const PRODUCTS = [
     amountCents: 3900,
   },
   {
+    slug: 'academy-dodge-ram-climate',
+    placeholder: 'price_REPLACE_ACADEMY_DODGE_RAM_CLIMATE',
+    name: 'Dodge RAM Dual Zone Climate Control: Diagnosis and Repair — ScrewedScore Academy',
+    description: 'A 7-module lesson on diagnosing and verifying a 2006-2007 Dodge RAM dual zone climate control head unit.',
+    amountCents: 999,
+  },
+  {
     slug: 'academy-bundle',
     placeholder: 'price_REPLACE_ACADEMY_BUNDLE',
     name: 'ScrewedScore Academy — Complete Bundle',
